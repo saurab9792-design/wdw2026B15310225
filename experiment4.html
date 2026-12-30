@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hotel Room Booking Form</title>
+</head>
+<body>
+<form align="center" action="submit.php" method="get">
+<fieldset>
+<br>
+<h1 align="center">Hotel Room Booking Form</h1>
+<label for="name">Full name:</label>
+<input type="text" id="name" name="name" required /><br/><br>
+<label for="email">Enter your email:</label>
+<input type="email" id="email" name="email" required /><br/><br>
+<label for="phone">Phone:</label>
+<input type="tel" id="phone" name="phone" required /><br/><br>
+<label for="checkin">Check-in date:</label>
+<input type="date" id="checkin" name="checkin" required /><br/><br>
+<label for="checkout">Check-out date:</label>
+<input type="date" id="checkout" name="checkout" required /><br/><br>
+<label for="roomtype">Room Type:</label>
+<select id="roomtype" name="roomtype">
+    <option>Choose an option</option>
+    <option value="Single Room">Single Room</option>
+    <option value="Double-Bed Room">Double-Bed Room</option>
+    <option value="Sweet">Sweet</option>
+    <option value="Delux Room">Delux Room</option>
+</select>
+<br><br>
+<label for="guest">Number Of Guest:</label>
+<input type="number" id="guest" name="guest" required /><br/><br>
+<label for="response">Special Response:</label>
+<textarea id="response" name="response" required></textarea>
+<br><br>
+<button type="submit">Book Now</button>
+<button type="reset">Reset Form</button>
+</fieldset>
+</form>
+</body>
+</html>
